@@ -1,0 +1,11 @@
+# Data
+/data/
+
+#models
+/models/
+
+#env
+.env
+
+#references
+/references/
